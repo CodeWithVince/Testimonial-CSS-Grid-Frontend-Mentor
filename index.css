@@ -1,0 +1,242 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+html {
+    box-sizing: border-box;
+    font-family: "Barlow Semi Condensed", sans-serif;
+}
+body {
+    font-size: 13px;
+    background-color: hsl(214, 17%, 92%);
+}
+
+#testimolials-container {
+    padding: 20px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#testimonial-1, #testimonial-2, #testimonial-3, #testimonial-4, #testimonial-5 {
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+#profile-image {
+    border-radius: 50%;
+}
+
+#testinomial-header {
+    display: flex;
+    padding: 5px;
+}
+
+#testimonials-name {
+    margin-top: 5px;
+    margin-left: 5px;
+}
+
+#profile-status {
+    opacity: 70%;
+    margin-top: 5px;
+}
+
+#testimonial-heading {
+    margin-bottom: 10px;
+    margin-top: 10px;
+    font-weight: 600;
+}
+
+#testimonial-para {
+    font-weight: 500;
+}
+
+
+/* Testimonial-1*/
+
+#testimonial-1 {
+    background-color: hsl(263, 55%, 52%);
+    position: relative;    
+}
+
+#testimonial-1 #profile-image {
+    border: solid 2px hsl(263, 54%, 70%);
+}
+
+#quatation-img{
+    position: absolute;
+    top: 5%;
+    right: 18%;
+    z-index: 0;
+    opacity: 80%;
+}
+
+#testimonial-1 #testimonials-name #name {
+    color: hsl(260, 100%, 95%);
+}
+
+#testimonial-1 #testimonials-name #profile-status {
+    color: hsl(260, 100%, 95%);
+}
+
+#testimonial-1 #testimonial-heading {
+    color: hsl(260, 100%, 95%);
+    z-index: 1;
+    position: relative;
+}
+
+#testimonial-1 #testimonial-para {
+    color: hsl(264, 82%, 80%);
+}
+
+/* Testimonial-2*/
+
+#testimonial-2 {
+    background-color: hsl(217, 19%, 35%);    
+}
+
+#testimonial-2 #profile-image {
+    border: solid 2px hsl(224, 10%, 45%);
+}
+
+#testimonial-2 #testimonials-name #name {
+    color: hsl(214, 17%, 92%);
+}
+
+#testimonial-2 #testimonials-name #profile-status {
+    color: hsl(0, 0%, 81%);
+}
+
+#testimonial-2 #testimonial-heading {
+    color: hsl(214, 17%, 92%);
+}
+
+#testimonial-2 #testimonial-para {
+    color: hsl(0, 0%, 81%);
+}
+
+/* Testimonial-3*/
+
+#testimonial-3 {
+    background-color: hsl(0, 0%, 100%);    
+}
+
+#testimonial-3 #profile-image {
+    border: solid 2px hsl(214, 17%, 92%);
+}
+
+#testimonial-3 #testimonials-name #name {
+    color: hsl(217, 19%, 35%);
+}
+
+#testimonial-3 #testimonials-name #profile-status {
+    color: hsl(217, 19%, 35%);
+}
+
+#testimonial-3 #testimonial-heading {
+    color: hsl(217, 19%, 35%);
+}
+
+#testimonial-3 #testimonial-para {
+    color: hsl(224, 10%, 45%);
+}
+
+/* Testimonial-4*/
+
+#testimonial-4 {
+    background-color: hsl(219, 29%, 14%);    
+}
+
+#testimonial-4 #profile-image {
+    border: solid 2px hsl(263, 55%, 52%);
+}
+
+#testimonial-4 #testimonials-name #name {
+    color: hsl(0, 0%, 81%);
+}
+
+#testimonial-4 #testimonials-name #profile-status {
+    color: hsl(0, 0%, 100%);
+}
+
+#testimonial-4 #testimonial-heading {
+    color: hsl(0, 0%, 81%);
+}
+
+#testimonial-4 #testimonial-para {
+    color: hsl(0, 0%, 81%);
+}
+
+/* Testimonial-5*/
+
+#testimonial-5 {
+    background-color: hsl(0, 0%, 100%);    
+}
+
+#testimonial-5 #profile-image {
+    border: solid 2px hsl(0, 0%, 81%);
+}
+
+#testimonial-5 #testimonials-name #name {
+    color: hsl(217, 19%, 35%);
+}
+
+#testimonial-5 #testimonials-name #profile-status {
+    color: hsl(217, 19%, 35%);
+}
+
+#testimonial-5 #testimonial-heading {
+    color: hsl(217, 19%, 35%);
+}
+
+#testimonial-5 #testimonial-para {
+    color: hsl(224, 10%, 45%);
+}
+
+@media (min-width: 576px) {
+    #testimolials-container {
+        display: flex;
+        max-width: 800px;
+        margin: 0 auto;
+    }
+    
+    #testimonial-5 {
+        flex-basis: 25%;
+    }
+
+    #left-flex-container {
+        display: flex;
+        flex-direction: column;
+        flex-basis: 75%;
+    }
+
+    #top-testimonial-flex-container {
+        display: flex;
+        flex-basis: 50%;
+    }
+
+    #bottom-testimonial-flex-container {
+        display: flex;
+        flex-basis: 50%;
+    }
+
+    #testimonial-1 {
+        flex-basis: 65%;
+        margin-right: 10px;
+    }
+    #testimonial-2 {
+        flex-basis: 35%;
+        margin-right: 10px;
+    }
+
+    #testimonial-3 {
+        flex-basis: 35%;
+        margin-right: 10px;
+    }
+
+    #testimonial-4 {
+        flex-basis: 65%;
+        margin-right: 10px;
+    }
+}
